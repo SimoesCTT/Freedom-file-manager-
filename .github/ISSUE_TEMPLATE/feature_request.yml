@@ -1,0 +1,8 @@
+name: Feature request
+description: Suggest an improvement (must keep no-ads/no-trackers/no-network)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What should it do?}
+    validations: {required: true}

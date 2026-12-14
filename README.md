@@ -1,66 +1,41 @@
-# Freedom-file-manager-
-Free, no-ads, no-tracker file manager. Full storage access, GPL-3.0.
+![Freedom File Manager](assets/banner.svg)
 
 # Freedom File Manager
 
-A free, ad-free, tracker-free file manager for Android.
+**A file manager that cannot phone home.** No ads, no trackers, no account — and no `INTERNET` permission at all, so the app has no network capability to abuse.
 
-No ads. No analytics. No network permission. No limitations.
+[![CI](https://github.com/SimoesCTT/Freedom-file-manager-/actions/workflows/ci.yml/badge.svg)](https://github.com/SimoesCTT/Freedom-file-manager-/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/SimoesCTT/Freedom-file-manager-)](https://github.com/SimoesCTT/Freedom-file-manager-/releases)
+[![Licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-blue.svg)](LICENSE)
 
 ## Features
 
-- Browse internal and external storage
-- Tap folders to enter, Back to go up
-- Open files with any installed app (via Android's share/open system)
-- Create new folders
-- Sorted view: folders first, then files, alphabetical
-- Light/Dark theme (follows system)
-- Material 3 design
+- Browse internal and external storage roots with full storage access
+- Folders-first alphabetical view, hidden-file toggle, light/dark Material 3 theme
+- Multi-select with rename, delete, copy, move and paste
+- Create folders, view file details, open files with any installed app
+- ZIP support built in: extract archives and compress selections
+- No ads, no analytics, no network permission — nothing to consent to
 
-## Planned
+## Install
 
-- Rename, delete, copy, move
-- Search within a folder
-- Breadcrumb navigation
-- File details dialog
-- Real per-filetype icons
-- Grid view
+Download the APK from the [Releases page](https://github.com/SimoesCTT/Freedom-file-manager-/releases) and open it on your Android device (allow installing from your browser/files app when prompted). Also published on RuStore, and coming to [itch.io](https://amexsimoesgmailcom.itch.io/) as a $2.99 packaged build that supports development — the GPL-3.0 source stays free here either way.
 
-## Screenshots
-
-_(to be added)_
+> The release workflow attaches a debug-signed APK because the release keystore is kept locally by the maintainer, not in CI.
 
 ## Permissions
 
 | Permission | Why |
 |---|---|
-| `MANAGE_EXTERNAL_STORAGE` | Required to browse and modify all files on the device. Without this, a file manager can only see its own sandbox. |
-| `READ_EXTERNAL_STORAGE` | Fallback for Android 10 and below. |
-| `WRITE_EXTERNAL_STORAGE` | Fallback for Android 9 and below. |
+| `MANAGE_EXTERNAL_STORAGE` | Browse and modify all files; without it a file manager only sees its own sandbox |
+| `READ_EXTERNAL_STORAGE` | Fallback for older Android versions |
+| `WRITE_EXTERNAL_STORAGE` | Fallback for Android 9 and below |
 
-**This app does not request the `INTERNET` permission.** It cannot phone home, because it has no network capability at all.
+**No `INTERNET` permission is requested.** Verify it yourself in `app/src/main/AndroidManifest.xml`.
 
-## Building
+## Build from source
 
-Requires JDK 17+ and the Android SDK (compileSdk 34, build-tools 34.0.0).
-
-```bash
-git clone https://github.com/YOUR_USERNAME/freedom-file-manager.git
-cd freedom-file-manager
-./gradlew assembleDebug
-
-## Install
-
-### Download an APK
-
-Download the APK attached to a release on the
-[Releases page](https://github.com/SimoesCTT/Freedom-file-manager-/releases), transfer it to
-your Android device if needed, and open it to install (you may need to allow
-installing from your browser/file manager). The release workflow attaches a debug APK because the release build type needs the maintainer's local signing keystore, which is not stored in this repository or in CI; a signed release build must be produced locally by the maintainer.
-
-### Build from source
-
-Requirements: Android Studio, or JDK 17 plus the Android SDK.
+Requires JDK 17+ and the Android SDK (compileSdk 34).
 
 ```bash
 git clone https://github.com/SimoesCTT/Freedom-file-manager-.git
@@ -68,5 +43,10 @@ cd Freedom-file-manager-
 ./gradlew assembleDebug
 ```
 
-The debug APK is written under `app/build/outputs/apk/debug/`. You can also
-open the project in Android Studio and run/build it from there.
+Package: `com.free.files` · minSdk 24 · targetSdk 34 · Kotlin
+
+## Licence
+
+GPL-3.0-or-later — see [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md).
+
+Part of the SimoesCTT catalogue: [GitHub](https://github.com/SimoesCTT) · [itch.io store](https://amexsimoesgmailcom.itch.io/) · [signed RPM/DEB repo](https://simoesctt.github.io/packages/)
