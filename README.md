@@ -2,6 +2,12 @@
 
 # Freedom File Manager
 
+
+<!-- payhip-funnel -->
+> **▶ Get Freedom File Manager ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/c8OYR?utm_source=github&utm_medium=readme&utm_campaign=Freedom-file-manager-) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 **A file manager that cannot phone home.** No ads, no trackers, no account — and no `INTERNET` permission at all, so the app has no network capability to abuse.
 
 [![CI](https://github.com/SimoesCTT/Freedom-file-manager-/actions/workflows/ci.yml/badge.svg)](https://github.com/SimoesCTT/Freedom-file-manager-/actions/workflows/ci.yml)
